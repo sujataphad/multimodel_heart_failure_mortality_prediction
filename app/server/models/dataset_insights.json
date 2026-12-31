@@ -1,0 +1,29 @@
+{
+  "total_admissions": 400,
+  "train_count": 320,
+  "test_count": 80,
+  "survived_count": 304,
+  "died_count": 96,
+  "mortality_rate": 24.0,
+  "gender_counts": {
+    "M": 233,
+    "F": 167
+  },
+  "age_summary": {
+    "min": 29,
+    "mean": 68.2,
+    "max": 95
+  },
+  "missing_values": {
+    "nt_probnp": 8,
+    "ejection_fraction": 12,
+    "sodium": 9,
+    "hemoglobin": 10
+  },
+  "modalities": {
+    "EHR": 400,
+    "Clinical Notes": 400,
+    "Chest X-ray (NIH Proxy)": 400
+  },
+  "data_source_note": "EHR and clinical notes are synthetically generated using the MIMIC-IV schema. Chest X-ray images are sourced externally from the NIH Chest X-ray sample and are NOT linked to the same real patients. Prototype demonstration only."
+}

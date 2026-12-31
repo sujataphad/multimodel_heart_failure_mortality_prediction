@@ -1,0 +1,163 @@
+[
+  {
+    "config": "EHR Only",
+    "features": 13,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.699,
+    "cv_auroc_std": 0.065,
+    "test_auroc": 0.818,
+    "auroc_95ci": [
+      0.698,
+      0.909
+    ],
+    "test_auprc": 0.647,
+    "auprc_95ci": [
+      0.453,
+      0.818
+    ],
+    "f1": 0.565,
+    "precision": 0.481,
+    "sensitivity_recall": 0.684,
+    "specificity": 0.77,
+    "brier": 0.177,
+    "n_test": 80
+  },
+  {
+    "config": "Notes Only",
+    "features": 300,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.593,
+    "cv_auroc_std": 0.083,
+    "test_auroc": 0.657,
+    "auroc_95ci": [
+      0.502,
+      0.799
+    ],
+    "test_auprc": 0.355,
+    "auprc_95ci": [
+      0.222,
+      0.588
+    ],
+    "f1": 0.449,
+    "precision": 0.367,
+    "sensitivity_recall": 0.579,
+    "specificity": 0.689,
+    "brier": 0.235,
+    "n_test": 80
+  },
+  {
+    "config": "CXR Only",
+    "features": 2048,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.773,
+    "cv_auroc_std": 0.056,
+    "test_auroc": 0.743,
+    "auroc_95ci": [
+      0.612,
+      0.871
+    ],
+    "test_auprc": 0.502,
+    "auprc_95ci": [
+      0.3,
+      0.752
+    ],
+    "f1": 0.514,
+    "precision": 0.562,
+    "sensitivity_recall": 0.474,
+    "specificity": 0.885,
+    "brier": 0.167,
+    "n_test": 80
+  },
+  {
+    "config": "EHR + Notes",
+    "features": 313,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.647,
+    "cv_auroc_std": 0.081,
+    "test_auroc": 0.714,
+    "auroc_95ci": [
+      0.584,
+      0.846
+    ],
+    "test_auprc": 0.42,
+    "auprc_95ci": [
+      0.267,
+      0.659
+    ],
+    "f1": 0.478,
+    "precision": 0.407,
+    "sensitivity_recall": 0.579,
+    "specificity": 0.738,
+    "brier": 0.209,
+    "n_test": 80
+  },
+  {
+    "config": "EHR + CXR",
+    "features": 2061,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.79,
+    "cv_auroc_std": 0.056,
+    "test_auroc": 0.771,
+    "auroc_95ci": [
+      0.65,
+      0.888
+    ],
+    "test_auprc": 0.542,
+    "auprc_95ci": [
+      0.338,
+      0.787
+    ],
+    "f1": 0.5,
+    "precision": 0.615,
+    "sensitivity_recall": 0.421,
+    "specificity": 0.918,
+    "brier": 0.157,
+    "n_test": 80
+  },
+  {
+    "config": "Notes + CXR",
+    "features": 2348,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.792,
+    "cv_auroc_std": 0.054,
+    "test_auroc": 0.807,
+    "auroc_95ci": [
+      0.679,
+      0.921
+    ],
+    "test_auprc": 0.592,
+    "auprc_95ci": [
+      0.388,
+      0.844
+    ],
+    "f1": 0.686,
+    "precision": 0.75,
+    "sensitivity_recall": 0.632,
+    "specificity": 0.934,
+    "brier": 0.132,
+    "n_test": 80
+  },
+  {
+    "config": "EHR + Notes + CXR",
+    "features": 2361,
+    "threshold": 0.5,
+    "cv_auroc_mean": 0.803,
+    "cv_auroc_std": 0.054,
+    "test_auroc": 0.821,
+    "auroc_95ci": [
+      0.696,
+      0.927
+    ],
+    "test_auprc": 0.609,
+    "auprc_95ci": [
+      0.398,
+      0.852
+    ],
+    "f1": 0.647,
+    "precision": 0.733,
+    "sensitivity_recall": 0.579,
+    "specificity": 0.934,
+    "brier": 0.128,
+    "n_test": 80
+  }
+]
