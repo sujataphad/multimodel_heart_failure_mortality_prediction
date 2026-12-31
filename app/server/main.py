@@ -62,6 +62,10 @@ def get_risk_tier(prob: float) -> str:
     return "High"
 
 
+@app.get("/")
+def root():
+    return {"message": "HF Multimodal Mortality Prediction API is running", "docs": "/docs"}
+
 @app.get("/health")
 def health_check():
     return {
